@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2026-12-14T04:34:11Z",
+  "updatedAt": "2026-12-14T21:32:48Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -1640,6 +1640,72 @@
       "detectedAt": "2026-12-13T13:33:48Z",
       "recoveredAt": "2026-12-14T04:34:11Z",
       "durationSeconds": 54023,
+      "maxSeverity": 5,
+      "statusLabel": "erro"
+    },
+    {
+      "id": "nfce-SC-20261214T213248Z",
+      "key": "nfce:SC",
+      "document": "nfce",
+      "uf": "SC",
+      "detectedAt": "2026-12-14T21:32:48Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "nfce-RO-20261214T213248Z",
+      "key": "nfce:RO",
+      "document": "nfce",
+      "uf": "RO",
+      "detectedAt": "2026-12-14T21:32:48Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-AP-20261214T213248Z",
+      "key": "cte:AP",
+      "document": "cte",
+      "uf": "AP",
+      "detectedAt": "2026-12-14T21:32:48Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 5,
+      "statusLabel": "erro"
+    },
+    {
+      "id": "cte-PE-20261214T213248Z",
+      "key": "cte:PE",
+      "document": "cte",
+      "uf": "PE",
+      "detectedAt": "2026-12-14T21:32:48Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 5,
+      "statusLabel": "erro"
+    },
+    {
+      "id": "cte-SP-20261214T213248Z",
+      "key": "cte:SP",
+      "document": "cte",
+      "uf": "SP",
+      "detectedAt": "2026-12-14T21:32:48Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 5,
+      "statusLabel": "erro"
+    },
+    {
+      "id": "cte-RR-20261214T213248Z",
+      "key": "cte:RR",
+      "document": "cte",
+      "uf": "RR",
+      "detectedAt": "2026-12-14T21:32:48Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
       "maxSeverity": 5,
       "statusLabel": "erro"
     }
