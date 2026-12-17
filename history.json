@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2026-12-16T18:17:54Z",
+  "updatedAt": "2026-12-17T00:22:34Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -1715,8 +1715,8 @@
       "document": "nfce",
       "uf": "CE",
       "detectedAt": "2026-12-16T18:17:54Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-17T00:22:34Z",
+      "durationSeconds": 21880,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     },
@@ -1726,8 +1726,8 @@
       "document": "cte",
       "uf": "AC",
       "detectedAt": "2026-12-16T18:17:54Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-17T00:22:34Z",
+      "durationSeconds": 21880,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     },
