@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2026-12-19T20:29:59Z",
+  "updatedAt": "2026-12-20T14:33:16Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -2223,6 +2223,17 @@
       "detectedAt": "2026-12-19T17:34:06Z",
       "recoveredAt": "2026-12-19T20:29:59Z",
       "durationSeconds": 10553,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "nfce-SP-20261220T143316Z",
+      "key": "nfce:SP",
+      "document": "nfce",
+      "uf": "SP",
+      "detectedAt": "2026-12-20T14:33:16Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     }
