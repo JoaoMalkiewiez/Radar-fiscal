@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2026-12-22T11:27:01Z",
+  "updatedAt": "2026-12-22T18:10:05Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -2238,6 +2238,39 @@
       "statusLabel": "muito_lento"
     },
     {
+      "id": "cte-MA-20261222T112701Z",
+      "key": "cte:MA",
+      "document": "cte",
+      "uf": "MA",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": "2026-12-22T18:10:05Z",
+      "durationSeconds": 24184,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-PA-20261222T112701Z",
+      "key": "cte:PA",
+      "document": "cte",
+      "uf": "PA",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": "2026-12-22T18:10:05Z",
+      "durationSeconds": 24184,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-RN-20261222T112701Z",
+      "key": "cte:RN",
+      "document": "cte",
+      "uf": "RN",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": "2026-12-22T18:10:05Z",
+      "durationSeconds": 24184,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
       "id": "cte-AC-20261222T112701Z",
       "key": "cte:AC",
       "document": "cte",
@@ -2260,28 +2293,6 @@
       "statusLabel": "muito_lento"
     },
     {
-      "id": "cte-MA-20261222T112701Z",
-      "key": "cte:MA",
-      "document": "cte",
-      "uf": "MA",
-      "detectedAt": "2026-12-22T11:27:01Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
-      "maxSeverity": 3,
-      "statusLabel": "muito_lento"
-    },
-    {
-      "id": "cte-PA-20261222T112701Z",
-      "key": "cte:PA",
-      "document": "cte",
-      "uf": "PA",
-      "detectedAt": "2026-12-22T11:27:01Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
-      "maxSeverity": 3,
-      "statusLabel": "muito_lento"
-    },
-    {
       "id": "cte-TO-20261222T112701Z",
       "key": "cte:TO",
       "document": "cte",
@@ -2293,11 +2304,77 @@
       "statusLabel": "muito_lento"
     },
     {
-      "id": "cte-RN-20261222T112701Z",
-      "key": "cte:RN",
+      "id": "cte-GO-20261222T181005Z",
+      "key": "cte:GO",
       "document": "cte",
-      "uf": "RN",
-      "detectedAt": "2026-12-22T11:27:01Z",
+      "uf": "GO",
+      "detectedAt": "2026-12-22T18:10:05Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-PI-20261222T181005Z",
+      "key": "cte:PI",
+      "document": "cte",
+      "uf": "PI",
+      "detectedAt": "2026-12-22T18:10:05Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-PB-20261222T181005Z",
+      "key": "cte:PB",
+      "document": "cte",
+      "uf": "PB",
+      "detectedAt": "2026-12-22T18:10:05Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-ES-20261222T181005Z",
+      "key": "cte:ES",
+      "document": "cte",
+      "uf": "ES",
+      "detectedAt": "2026-12-22T18:10:05Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-RS-20261222T181005Z",
+      "key": "cte:RS",
+      "document": "cte",
+      "uf": "RS",
+      "detectedAt": "2026-12-22T18:10:05Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-RJ-20261222T181005Z",
+      "key": "cte:RJ",
+      "document": "cte",
+      "uf": "RJ",
+      "detectedAt": "2026-12-22T18:10:05Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-SE-20261222T181005Z",
+      "key": "cte:SE",
+      "document": "cte",
+      "uf": "SE",
+      "detectedAt": "2026-12-22T18:10:05Z",
       "recoveredAt": null,
       "durationSeconds": null,
       "maxSeverity": 3,
