@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2026-12-20T18:47:48Z",
+  "updatedAt": "2026-12-22T11:27:01Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -2234,6 +2234,72 @@
       "detectedAt": "2026-12-20T14:33:16Z",
       "recoveredAt": "2026-12-20T18:47:48Z",
       "durationSeconds": 15272,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-AC-20261222T112701Z",
+      "key": "cte:AC",
+      "document": "cte",
+      "uf": "AC",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-AL-20261222T112701Z",
+      "key": "cte:AL",
+      "document": "cte",
+      "uf": "AL",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-MA-20261222T112701Z",
+      "key": "cte:MA",
+      "document": "cte",
+      "uf": "MA",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-PA-20261222T112701Z",
+      "key": "cte:PA",
+      "document": "cte",
+      "uf": "PA",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-TO-20261222T112701Z",
+      "key": "cte:TO",
+      "document": "cte",
+      "uf": "TO",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
+    },
+    {
+      "id": "cte-RN-20261222T112701Z",
+      "key": "cte:RN",
+      "document": "cte",
+      "uf": "RN",
+      "detectedAt": "2026-12-22T11:27:01Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     }
