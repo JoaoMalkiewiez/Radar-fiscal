@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2026-12-26T07:07:45Z",
+  "updatedAt": "2026-12-26T14:08:22Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -2412,6 +2412,17 @@
       "durationSeconds": 55383,
       "maxSeverity": 5,
       "statusLabel": "erro"
+    },
+    {
+      "id": "cte-MG-20261226T140822Z",
+      "key": "cte:MG",
+      "document": "cte",
+      "uf": "MG",
+      "detectedAt": "2026-12-26T14:08:22Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
     }
   ]
 }
