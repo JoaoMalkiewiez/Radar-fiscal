@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2026-12-31T17:32:44Z",
+  "updatedAt": "2026-12-31T22:49:49Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -2474,8 +2474,8 @@
       "document": "nfce",
       "uf": "AP",
       "detectedAt": "2026-12-31T17:32:44Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-31T22:49:49Z",
+      "durationSeconds": 19025,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     },
@@ -2485,8 +2485,8 @@
       "document": "nfce",
       "uf": "AC",
       "detectedAt": "2026-12-31T17:32:44Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-31T22:49:49Z",
+      "durationSeconds": 19025,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     },
@@ -2496,8 +2496,8 @@
       "document": "nfce",
       "uf": "MA",
       "detectedAt": "2026-12-31T17:32:44Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-31T22:49:49Z",
+      "durationSeconds": 19025,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     },
@@ -2507,8 +2507,8 @@
       "document": "nfce",
       "uf": "PA",
       "detectedAt": "2026-12-31T17:32:44Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-31T22:49:49Z",
+      "durationSeconds": 19025,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     },
@@ -2518,8 +2518,8 @@
       "document": "nfce",
       "uf": "RR",
       "detectedAt": "2026-12-31T17:32:44Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-31T22:49:49Z",
+      "durationSeconds": 19025,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     },
@@ -2529,8 +2529,8 @@
       "document": "nfce",
       "uf": "TO",
       "detectedAt": "2026-12-31T17:32:44Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2026-12-31T22:49:49Z",
+      "durationSeconds": 19025,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     }
