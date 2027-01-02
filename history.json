@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2027-01-02T07:05:59Z",
+  "updatedAt": "2027-01-02T14:25:31Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -2562,8 +2562,8 @@
       "document": "nfce",
       "uf": "MT",
       "detectedAt": "2027-01-02T07:05:59Z",
-      "recoveredAt": null,
-      "durationSeconds": null,
+      "recoveredAt": "2027-01-02T14:25:31Z",
+      "durationSeconds": 26372,
       "maxSeverity": 3,
       "statusLabel": "muito_lento"
     }
