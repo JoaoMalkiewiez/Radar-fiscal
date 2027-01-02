@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trackingSince": "2026-10-23T19:08:45Z",
-  "updatedAt": "2027-01-01T11:34:38Z",
+  "updatedAt": "2027-01-02T07:05:59Z",
   "incidents": [
     {
       "id": "cte-AP-20261023T201042Z",
@@ -2555,6 +2555,17 @@
       "durationSeconds": 29572,
       "maxSeverity": 5,
       "statusLabel": "erro"
+    },
+    {
+      "id": "nfce-MT-20270102T070559Z",
+      "key": "nfce:MT",
+      "document": "nfce",
+      "uf": "MT",
+      "detectedAt": "2027-01-02T07:05:59Z",
+      "recoveredAt": null,
+      "durationSeconds": null,
+      "maxSeverity": 3,
+      "statusLabel": "muito_lento"
     }
   ]
 }
